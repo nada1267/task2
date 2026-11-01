@@ -170,6 +170,3 @@ Everything is written to `SIWARE_OUT`:
 * The safety thresholds in the advisory layer are **illustrative**. This is a research prototype, not a certified safety device.
 * The "Limitations" section of `report.html` is static text (`LIMITATIONS` in `sfm/report.py`) — update it after your own runs.
 
-
-
-```
