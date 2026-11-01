@@ -164,7 +164,7 @@ Everything is written to `SIWARE_OUT`:
 | `figs/*.png` | all figures |
 | `report.html` | self-contained interactive report (open it in any browser) |
 
----
+
 
 ## ⚠️ 6. Notes
 
