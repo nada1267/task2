@@ -1,7 +1,5 @@
 #  Spectral Foundation Model (SFM) for Multi-Gas FTIR Analysis
 *(3 M spectra, 257 channels, 2083–7143 cm⁻¹, 12 gases)*
-
-**This repository is the modular version of the `si-ware-eda` notebook .**
 --- 
 ##  Problem Statement
  Quantitative and qualitative analysis of complex gas mixtures using Fourier-Transform Infrared (FTIR) spectroscopy is often hindered by severe spectral overlaps, environmental noise, baseline drifts, and high data labeling costs. Conventional chemometric methods struggle to generalize across diverse multi-gas scenarios ($0 \le N \le 10$ gases) without massive amounts of fully labeled empirical data. This project addresses this challenge by introducing a **Spectral Foundation Model (SFM)** leveraging self-supervised pre-training on large-scale synthetic spectra to learn robust representations, enabling accurate multi-gas identification and concentration estimation even with minimal labeled data. 
