@@ -59,8 +59,3 @@ This dataset, along with its simulation pipeline notebook and generation present
 
 For inquiries or suggestions regarding the dataset generation, feel free to open an issue or reach out directly via [na6513210@gmail.com](mailto:na6513210@gmail.com).
 
-```
-
-<FollowUp label="هل ظهرت الرموز بشكل سليم الآن بعد هذا التعديل على جيت هب؟" query="هل ظهرت الرموز بشكل سليم الآن بعد هذا التعديل على جيت هب؟"/>
-
-```
